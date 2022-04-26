@@ -34,7 +34,9 @@ and the method could be like
 
 # Interjecting into the 'Play' process
 Say, you want to confirm a playback window exists when play is initiated. 
-From src/main/session/controllers/Driver/index.ts
+From src/main/session/controllers/Driver/index.ts ,   
+async onPlaybackStart({ driver }: WebDriverExecutor) {
+
 
 ```ts
 if (!playbackWindow) {
