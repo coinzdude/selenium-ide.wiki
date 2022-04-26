@@ -31,3 +31,14 @@ and the method could be like
         this.handlePlaybackWindow(playbackWindow)
   }
 ```
+
+# Interjecting into the 'Play' process
+Say, you want to confirm a playback window exists when play is initiated. 
+From src/main/session/controllers/Driver/index.ts
+
+```ts
+if (!playbackWindow) {
+  await this.session.windows.open('playback-window')
+  playbackWindow = this.session.windows.get('playback-window')
+}
+```
