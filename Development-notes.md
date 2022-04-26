@@ -1,0 +1,33 @@
+Here are various notes that other developers may find useful. If not, I will just collect these for myself! :-)
+
+# "Windows Management"
+Adding methods and invoking them.  Say you want to have a new "View" menu in the project editor that calls a window cleanup method.  
+To add the menu item, src\main\session\controllers\Menu\menus\projectView.ts
+add some menu item like
+```ts
+    {
+      accelerator: 'CommandOrControl+P',
+      label: 'Reset Playback Windows',
+      click: async () => {
+        await session.windows.initializePlaybackWindow()
+      }
+    }
+```
+The above initializePlaybackWindow() is defined within src\main\session\controllers\Windows\index.ts
+and the method could be like 
+```ts
+  async initialiizePlaybackWindow()
+  {
+        this.playbackWindows.forEach((bw) => {
+          if (!bw.closable) {
+            bw.closable = true
+          }
+          bw.close()
+        })
+
+        await this.close(playbackWindowName)
+        await this.open(playbackWindowName)
+        const playbackWindow = await this.get(playbackWindowName)
+        this.handlePlaybackWindow(playbackWindow)
+  }
+```
