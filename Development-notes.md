@@ -54,3 +54,6 @@ Because the above is a shared function, we can also move it to session/controlle
 # Commands
 src\browser\windows\ProjectEditor\components\Tests\TestCommandRow.tsx
 
+# Styling
+https://mui.com/material-ui/getting-started/installation/
+
