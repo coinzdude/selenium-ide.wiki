@@ -1,5 +1,9 @@
 Here are various notes that other developers may find useful. If not, I will just collect these for myself! :-)
 
+# Live debugging
+Sometimes it can be challenging to get at the 'dev tools' to see what is being drawn. You can use a browser while the electron app is running, and go to
+https://localhost:8315, this will show you an interactive view of your app which can more forcibly get into console.
+
 # "Windows Management"
 Adding methods and invoking them.  Say you want to have a new "View" menu in the project editor that calls a window cleanup method.  
 To add the menu item, src\main\session\controllers\Menu\menus\projectView.ts
