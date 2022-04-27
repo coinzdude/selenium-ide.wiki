@@ -44,3 +44,6 @@ if (!playbackWindow) {
   playbackWindow = this.session.windows.get('playback-window')
 }
 ```
+
+Because the above is a shared function, we can also move it to session/controllers/windows
+
