@@ -47,3 +47,6 @@ if (!playbackWindow) {
 
 Because the above is a shared function, we can also move it to session/controllers/windows
 
+# Commands
+src\browser\windows\ProjectEditor\components\Tests\TestCommandRow.tsx
+
