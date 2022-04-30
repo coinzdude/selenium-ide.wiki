@@ -57,3 +57,12 @@ src\browser\windows\ProjectEditor\components\Tests\TestCommandRow.tsx
 # Styling
 https://mui.com/material-ui/getting-started/installation/
 
+# App initialization and drawing
+src/main/session/controllers/Windows/index.ts 
+~ line 31: windowLoaderFactoryMap
+
+## This starts the webdriver process
+src/main/session/controllers/System/index.ts
+Line 10
+
+When you say window.open, it uses that windowLoaderFactoryMap, which uses the name to do the loading
