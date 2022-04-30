@@ -66,3 +66,11 @@ src/main/session/controllers/System/index.ts
 Line 10
 
 When you say window.open, it uses that windowLoaderFactoryMap, which uses the name to do the loading
+
+TabPanel is a component that only renders if the tab matches
+
+## what controls the initially loaded and selected side file and command number:
+src/api/commands/projects/load.ts
+Line 20
+
+
