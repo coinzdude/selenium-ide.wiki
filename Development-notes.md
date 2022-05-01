@@ -81,8 +81,10 @@ Line 20
 | src\browser\windows\ProjectEditor\components\Tests\TestCommandList.tsx | outer 'list' of commands |
 | src\browser\windows\ProjectEditor\components\Project\ProjectTab.tsx | Config / User prefs, project level settings |
 | src\browser\windows\ProjectEditor\renderer.tsx | owns the three tabs, test commands, suite, config |
-
-
+| src\browser\windows\ProjectEditor\components\Suites\AvailableSuiteTestList.tsx | the list of suites |
+|src\browser\windows\ProjectEditor\components\Suites\CurrentSuiteTestList.tsx|list of tests in selected suite |
+|src\browser\windows\ProjectEditor\components\Tests\TestCommandEditor.tsx|editor for the command properties|
+ 
 
 
 
