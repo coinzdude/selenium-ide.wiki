@@ -73,4 +73,16 @@ TabPanel is a component that only renders if the tab matches
 src/api/commands/projects/load.ts
 Line 20
 
+| Page | Description |
+| ----------- | ----------- |
+| src\browser\windows\ProjectEditor\renderer.tsx  | Project Editor tabs |
+| src\browser\windows\ProjectEditor\components\Tests\TestCommandRow.tsx| Draws one command |
+| src\browser\windows\ProjectEditor\components\Tests\TestCommandTable.tsx | outer 'table' of commands |
+| src\browser\windows\ProjectEditor\components\Tests\TestCommandList.tsx | outer 'list' of commands |
+| src\browser\windows\ProjectEditor\components\Project\ProjectTab.tsx | Config / User prefs, project level settings |
+| src\browser\windows\ProjectEditor\renderer.tsx | owns the three tabs, test commands, suite, config |
+
+
+
+
 
