@@ -1,3 +1,19 @@
+# Key pages
+| Page | Description |
+| ----------- | ----------- |
+| src\browser\windows\ProjectEditor\renderer.tsx  | Project Editor tabs |
+| src\browser\windows\ProjectEditor\tabs\Tests\TestCommandRow.tsx| Draws one command |
+| src\browser\windows\ProjectEditor\components\Tests\TestCommandTable.tsx | outer 'table' of commands |
+| src\browser\windows\ProjectEditor\components\Tests\TestCommandList.tsx | outer 'list' of commands |
+| src\browser\windows\ProjectEditor\components\Project\ProjectTab.tsx | Config / User prefs, project level settings |
+| src\browser\windows\ProjectEditor\renderer.tsx | owns the three tabs, test commands, suite, config |
+| src\browser\windows\ProjectEditor\components\Suites\AvailableSuiteTestList.tsx | the list of suites |
+|src\browser\windows\ProjectEditor\components\Suites\CurrentSuiteTestList.tsx|list of tests in selected suite |
+|src\browser\windows\ProjectEditor\tabs\Tests\TestCommandEditor.tsx|editor for the command properties|
+|src\main\session\controllers\Projects\index.ts| main events, new, load, save, unload |
+|src\main\session\controllers\Windows\index.ts| app/window lifecycle, onProjectLoaded, initializePlaybackWindow |
+|src\main\index.ts|app start, close events|
+
 Here are various notes that other developers may find useful. If not, I will just collect these for myself! :-)
 
 # Live debugging
@@ -72,20 +88,4 @@ TabPanel is a component that only renders if the tab matches
 ## what controls the initially loaded and selected side file and command number:
 src/api/commands/projects/load.ts
 Line 20
-
-# Key pages
-| Page | Description |
-| ----------- | ----------- |
-| src\browser\windows\ProjectEditor\renderer.tsx  | Project Editor tabs |
-| src\browser\windows\ProjectEditor\components\Tests\TestCommandRow.tsx| Draws one command |
-| src\browser\windows\ProjectEditor\components\Tests\TestCommandTable.tsx | outer 'table' of commands |
-| src\browser\windows\ProjectEditor\components\Tests\TestCommandList.tsx | outer 'list' of commands |
-| src\browser\windows\ProjectEditor\components\Project\ProjectTab.tsx | Config / User prefs, project level settings |
-| src\browser\windows\ProjectEditor\renderer.tsx | owns the three tabs, test commands, suite, config |
-| src\browser\windows\ProjectEditor\components\Suites\AvailableSuiteTestList.tsx | the list of suites |
-|src\browser\windows\ProjectEditor\components\Suites\CurrentSuiteTestList.tsx|list of tests in selected suite |
-|src\browser\windows\ProjectEditor\tabs\Tests\TestCommandEditor.tsx|editor for the command properties|
-|src\main\session\controllers\Projects\index.ts| main events, new, load, save, unload |
-|src\main\session\controllers\Windows\index.ts| app/window lifecycle, onProjectLoaded, initializePlaybackWindow |
-|src\main\index.ts|app start, close events|
 
