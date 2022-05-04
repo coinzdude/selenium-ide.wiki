@@ -10,7 +10,7 @@
 | src\browser\windows\ProjectEditor\components\Suites\AvailableSuiteTestList.tsx | the list of suites |
 |src\browser\windows\ProjectEditor\components\Suites\CurrentSuiteTestList.tsx|list of tests in selected suite |
 |src\browser\windows\ProjectEditor\tabs\Tests\TestCommandEditor.tsx|editor for the command properties|
-|src\main\session\controllers\Projects\index.ts| main events, new, load, save, unload |
+|src\main\session\controllers\Projects\index.ts| main project events, new, load, save, unload |
 |src\main\session\controllers\Windows\index.ts| app/window lifecycle, onProjectLoaded, initializePlaybackWindow |
 |src\main\index.ts|app start, close events|
 |src\main\store\index.ts| storage | 
