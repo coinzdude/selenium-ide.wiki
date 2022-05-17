@@ -13,7 +13,7 @@
 |src\main\session\controllers\Projects\index.ts| main project events, new, load, save, unload |
 |src\main\session\controllers\Windows\index.ts| app/window lifecycle, onProjectLoaded, initializePlaybackWindow |
 |src\main\index.ts|app start, close events|
-|src\main\store\index.ts| storage | 
+|src\main\store\index.ts| storage, persistent user and project prefs | 
 
 Here are various notes that other developers may find useful. If not, I will just collect these for myself! :-)
 
