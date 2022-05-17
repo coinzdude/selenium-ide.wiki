@@ -15,6 +15,11 @@
 |src\main\index.ts|app start, close events|
 |src\main\store\index.ts| storage, persistent user and project prefs | 
 
+# Developer notes about the "mutators"
+mutator, is effectively shared ‘how do we manipulate the shared state if this api call succeeds’
+browser is specific to the web frontend ‘how do we execute this api call from the client’
+main is specific to the server frontend ‘how do we execute this api call on the server’. Its default is that it dereferences the corresponding method on session and calls that.
+
 Here are various notes that other developers may find useful. If not, I will just collect these for myself! :-)
 
 # Live debugging
